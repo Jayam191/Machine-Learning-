@@ -1,0 +1,15 @@
+Feature,Correlation,RFE,Random_Forest
+numeric__km_driven,True,False,True
+numeric__age_years,True,False,True
+ordinal__condition_grade,True,False,True
+onehot__brand_Bajaj,True,False,True
+onehot__brand_Hero,True,True,True
+onehot__brand_Honda,True,True,True
+onehot__brand_Royal Enfield,True,True,True
+onehot__brand_TVS,False,False,True
+onehot__fuel_Electric,True,True,True
+onehot__fuel_Petrol,True,True,True
+onehot__city_Ahmedabad,False,False,True
+onehot__city_Rajkot,False,False,True
+onehot__city_Surat,False,False,True
+onehot__city_Vadodara,True,False,True
