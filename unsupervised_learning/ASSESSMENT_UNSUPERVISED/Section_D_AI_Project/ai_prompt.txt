@@ -1,0 +1,17 @@
+Create a complete Python program for customer segmentation using K-Means clustering on a food delivery dataset.
+
+Requirements:
+
+1. Create a dataset containing at least 150 customers.
+2. Include three numerical features: monthly_orders, avg_spend, and avg_rating.
+3. Apply K-Means clustering.
+4. Use the Elbow Method to test K values from 2 to 9 and record inertia for each K.
+5. Plot the Elbow Method graph with proper axis labels and title.
+6. Select the optimal K based on the Elbow graph.
+7. Train the final K-Means model and assign cluster labels to all customers.
+8. Print the number of customers in each cluster.
+9. Print each cluster's centroid values rounded to 2 decimal places.
+10. Apply PCA to reduce the scaled dataset to two components.
+11. Create a 2D scatter plot with different colours for each cluster, a legend, and axis labels PC1 and PC2.
+
+Use Python, NumPy, Pandas, Matplotlib, and Scikit-learn. Write clean, executable code and display all graphs.

@@ -1,0 +1,6 @@
+method,cluster_1_size,cluster_2_size,cluster_3_size,balance_std
+single_euclidean,1,1,36,20.207259421636902
+complete_euclidean,1,1,36,20.207259421636902
+average_euclidean,1,1,36,20.207259421636902
+ward_euclidean,1,1,36,20.207259421636902
+average_manhattan,1,1,36,20.207259421636902

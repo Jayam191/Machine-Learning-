@@ -1,0 +1,6 @@
+merge,cluster_1,cluster_2,merge_distance,new_size
+1,Staple_05,Staple_07,0.041099918700672686,2
+2,Snack_01,Snack_04,0.08430313119083976,2
+3,Snack_09,Snack_12,0.09898238372043944,2
+4,Snack_11,Snack_09 + Snack_12,0.10880004229598186,3
+5,Staple_04,Staple_05 + Staple_07,0.11617367739934642,3

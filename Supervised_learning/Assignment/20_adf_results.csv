@@ -1,0 +1,5 @@
+series,adf_statistic,p_value,stationary
+Raw Series,0.8153688792060576,0.9918802434376411,False
+Log Series,-1.7170170891069587,0.4223667747703923,False
+Log Differenced,-2.7171305983881147,0.07112054815086184,False
+Log Differenced + Seasonal Differenced,-4.443324941831125,0.00024859123113840295,True

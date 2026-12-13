@@ -1,0 +1,1 @@
+The original AI-generated code did not apply feature scaling before K-Means clustering. Since the dataset features had different numerical ranges, avg_spend could dominate the distance calculations. I corrected this by applying StandardScaler before K-Means and PCA. I also used inverse_transform() to display cluster centroids in their original units.
